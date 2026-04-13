@@ -1,4 +1,4 @@
-# NCAA Tournament Seed Prediction — Final Four Analytics Challenge 2026
+# NCAA Tournament Seed Prediction - Final Four Analytics Challenge 2026
 
 > **1st Place - Final Four Analytics Challenge 2026**
 
